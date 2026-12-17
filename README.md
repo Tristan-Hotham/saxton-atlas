@@ -111,3 +111,5 @@ I wrote the text, with drafting and editing assistance from Claude (Anthropic), 
 ## Source terms
 
 Source gallica.bnf.fr / Bibliothèque nationale de France. The original maps are in the public domain. The project uses reproductions via Wikimedia Commons. Keep the source credit and check the applicable file and provider terms before reusing scans, especially commercially. The web copies are reduced in size. [Gallica conditions](https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica).
+
+[File-specific terms and current download](REUSE.md)
