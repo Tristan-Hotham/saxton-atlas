@@ -95,7 +95,7 @@ python3 code/07_release.py
 
 ## Sources and licences
 
-- Christopher Saxton, atlas of England and Wales, BnF https://gallica.bnf.fr/ark:/12148/btv1b55007148q, scans via Wikimedia Commons, public domain.
+- Christopher Saxton, atlas of England and Wales, BnF https://gallica.bnf.fr/ark:/12148/btv1b55007148q, public domain atlas, scans via Wikimedia Commons.
 - Wikidata (CC0); Natural Earth (public domain); OpenFreeMap and © OpenStreetMap contributors (ODbL) for the page's base map.
 - Borough, W. (1581) A Discours of the Variation of the Cumpas; Encyclopaedia Britannica (1911) Magnetism, Terrestrial; Evans, I. M. and Lawrence, H. (1979) Christopher Saxton, Elizabethan Map-maker.
 - Code MIT; text, figures and derived data CC BY 4.0.
@@ -107,3 +107,7 @@ Hotham, T. (2026) Saxton's atlas, measured. Zenodo. {https://doi.org/10.5281/zen
 Dr Tristan Hotham, Independent researcher. ORCID 0000-0003-4931-9349.
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+## Source terms
+
+Source gallica.bnf.fr / Bibliothèque nationale de France. The original maps are in the public domain. The project uses reproductions via Wikimedia Commons. Keep the source credit and check the applicable file and provider terms before reusing scans, especially commercially. The web copies are reduced in size. [Gallica conditions](https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica).
